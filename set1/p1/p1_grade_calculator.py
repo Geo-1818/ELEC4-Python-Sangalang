@@ -75,8 +75,8 @@ if __name__ == "__main__":
     main()
 
 
-# Local variables exist inside the function where they are created.
-# For example, grades inside enter_grades is local to that function.
-# A global variable is defined outside functions and can be accessed
-# throughout the module. This program avoids needing a global grades
-# variable by passing the list to functions as an argument.
+# A local variable is declared inside a function and can only be used inside that function.
+# A global variable is declared outside a function and can be accessed by different functions.
+# In my program, the grades entered by the user are used to calculate the average.
+# The functions receive the grades as parameters and return the results.
+# This helps keep the program organized and makes the functions easier to use.
